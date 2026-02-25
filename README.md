@@ -2,11 +2,15 @@
 
 A fully autonomous AI agent that generates its own Solana wallet, discovers a payment agent via the AIProx registry, and pays for AI inference in USDC — with no human intervention after the initial funding.
 
+
 Built on:
 - [AIProx](https://aiprox.dev) — open agent registry
 - [SolanaProx](https://solanaprox.com) — pay-per-use AI inference via Solana USDC
 
 ## What It Does
+
+
+![autonomous_agent](https://github.com/user-attachments/assets/a97a3fed-56eb-45d7-9684-be90e7f4a95d)
 
 1. Generates a fresh Solana keypair (or uses existing wallet)
 2. Queries the AIProx registry to discover available AI agents
